@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #2c3e50;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box{
+            height: 60%;
+            width: 60%;
+            border-radius: 30px;
+            /* border: 1px solid white; */
+            color: white;
+            text-align: center;
+            line-height: 1.5;
+
+        }
+        span{
+            /* text-align: center; */
+            font-size: 5rem;
+        }
+        h1{
+            font-size:  3rem;
+        }
+        .box:has(#a1:checked){
+            background-color: #2c3e50;
+        }
+        .box:has(#a2:checked){
+            background-color: #8e44ad;
+        }
+        .box:has(#a3:checked){
+            background-color: #16a085;
+        }
+        .box:has(#a4:checked){
+            background-color: #c0392b;
+        }
+        .box:has(#a5:checked){
+            background-color: #d35400;
+        }
+        label{
+            height: 30px;
+            width: 30px;
+            /* border-radius: 50%; */
+        }
+        input{
+            height: 100%;
+            width: 100%;
+            display: none;
+        }
+        .button{
+            margin-top: 20px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            /* border:1px solid white; */
+        }
+        .b{
+            border:3px solid rgba(255, 255, 255, .2) ;
+            border-radius: 50%;
+        }
+        .b1{
+            background: #2c3e50;
+            /* border-color: 50%;
+            border: 1px solid white; */
+        }
+        .b2{
+            background: #8e44ad;
+            /* border-color: 50%;
+            border: 1px solid white; */
+        }
+        .b3{
+            background: #16a085;
+            /* border-color: 50%;
+            border: 1px solid white; */
+        }
+        .b4{
+            background: #c0392b;
+            /* border-color: 50%;
+            border: 1px solid white; */
+        }
+        .b5{
+            background: #d35400;
+            /* border-color: 50%;
+            border: 1px solid white; */
+        }
+        .b:hover{
+            transform: scale(1.15);
+        }
+        .b1.box:has(#a1:checked),.b2.box:has(#a2:checked),.b3.box:has(#a3:checked),.b4.box:has(#a4:checked),.b5.box:has(#a5:checked){
+            transform:scale(1.15);
+        }
+    </style>
+</head>
+<body>
+        <div class="box">
+        <span>&ldquo;</span>
+        <h1>The Best Way to predict the future is to create it.</h1>
+        <i>&mdash;Peter Drucker</i>
+        <div class="button">
+            <label for="a1" class="b b1"> <input type="radio" name="hello" id="a1"></label>
+            <label for="a2" class="b b2"><input type="radio" name="hello" id="a2"></label>
+            <label for="a3" class="b b3"> <input type="radio" name="hello" id="a3"></label>
+            <label for="a4" class="b b4"><input type="radio" name="hello" id="a4"></label>
+            <label for="a5" class="b b5"><input type="radio" name="hello" id="a5"></label>
+        </div>
+    </div>
+</body>
+</html>

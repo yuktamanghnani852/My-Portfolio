@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Tepito</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* single-page addition: keeps anchored sections from hiding under the sticky header */
+    html{scroll-padding-top:72px}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#home" class="logo">Alex Tepito</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <!-- ===== HOME ===== -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="portrait"><img src="alex3.png" alt="Portrait of Alex Tepito"></div>
+      <div>
+        <p class="hello">Hello,</p>
+        <h1 class="intro">I’m a <em>photographer</em> based in Los Angeles, CA. I’m lucky to travel the world, documenting this <em>beautiful planet</em> of ours.</h1>
+        <a class="btn" href="#recent">See recent work</a>
+      </div>
+    </div>
+  </section>
+  <section class="recent" id="recent">
+    <div class="wrap">
+      <div class="up"><h2>Recent work</h2></div>
+      <div class="grid">
+        <figure><img src="alex.png" alt="Landscape photograph by Alex Tepito" loading="lazy"></figure>
+        <figure><img src="alex2.png" alt="Travel photograph by Alex Tepito" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="page" id="about">
+    <div class="narrow">
+      <div class="up"><h2>About</h2></div>
+      <h2 class="lead">From Los Angeles, CA. At home everywhere.</h2>
+      <p>If I have a camera in my hands, I’m happy. My travels take me to some of the world’s most incredible wild places and I’m honored to have the opportunity to capture and share them. Whether I’m there on assignment for top travel and nature magazines, or just exploring on my own, I try to bring back images that connect us to our planet.</p>
+      <p>In between trips, I teach photography and retouching classes in Los Angeles. I also sell prints of my personal work through the Belay Gallery, which organized my first solo show in 2017. Please contact them directly if you’re interested in acquiring one of my pieces.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="page" id="contact">
+    <div class="narrow">
+      <div class="up"><h2>Contact</h2></div>
+      <h2 class="lead">Have camera, will travel.</h2>
+      <p>Available for assignments, large and small, especially ones that require extensive trekking or extreme weather conditions.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:example@email.com">example@email.com</a></li>
+        <li><span>Phone</span><a href="tel:+15555555555">(555) 555-5555</a></li>
+        <li><span>Instagram</span><a href="#">@alextepito</a></li>
+      </ul>
+      <form class="msg" action="mailto:example@email.com" method="post" enctype="text/plain">
+        <div><label for="n">Your name</label><input id="n" name="name" required></div>
+        <div><label for="e">Your email</label><input id="e" type="email" name="email" required></div>
+        <div><label for="m">Tell me about the assignment</label><textarea id="m" name="message" required></textarea></div>
+        <button type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Alex Tepito</h2>
+      <p>My entertaining and infrequent newsletter is full of stories, photography tips and images that don’t make it to the blog.</p>
+      <p class="credit">Made with Squarespace</p>
+    </div>
+    <form class="news" action="#" method="post">
+      <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</footer>
+</body>
+</html>

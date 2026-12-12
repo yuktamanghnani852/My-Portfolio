@@ -1,0 +1,117 @@
+/* common style for pages shown inside the iframe */
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{background:transparent;}
+body{
+    min-height:100vh;display:flex;padding:20px;
+    color:white;line-height:1.8;
+    font-family:Georgia,'Times New Roman',serif;
+}
+.box{
+    margin:auto;width:100%;max-width:800px;padding:25px;
+    border-radius:24px;
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+.center{text-align:center;}
+
+/* banner (made with css, so no image file needed) */
+.pic{
+    height:clamp(140px,24vw,220px);
+    border-radius:18px;margin-bottom:20px;
+    display:flex;align-items:flex-end;justify-content:center;
+    font-size:clamp(60px,10vw,100px);
+    position:relative;overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.35);
+}
+.pic::before{              /* the sun */
+    content:"";position:absolute;
+    width:90px;height:90px;border-radius:50%;
+    background:#ffd166;top:18%;right:15%;
+    box-shadow:0 0 50px 15px rgba(255,209,102,.6);
+    animation:glow 4s ease-in-out infinite alternate;
+}
+.pic span{position:relative;line-height:1;margin-bottom:8px;}
+.lake{background:linear-gradient(#ff9f68 0%,#ffd8a8 55%,#2f6f8f 55%,#173f5c 100%);}
+.desert{background:linear-gradient(#e8743b 0%,#ffd8a8 60%,#d9a45b 60%,#b9803a 100%);}
+.temple{background:linear-gradient(#7b1e3f,#e8743b 60%,#4a1228 60%);}
+@keyframes glow{from{transform:scale(1);}to{transform:scale(1.15);}}
+
+h1{
+    font-size:clamp(25px,4vw,46px);
+    color:#ffd166;text-align:center;
+    letter-spacing:2px;
+}
+.line{
+    width:80px;height:4px;border-radius:99px;
+    background:linear-gradient(90deg,#ffd166,#ff9f68);
+    margin:5px auto 20px;
+}
+p{font-size:clamp(15px,1.5vw,19px);margin-bottom:12px;}
+
+/* small boxes (stats / info / list) */
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;}
+.cards div{
+    flex:1;min-width:150px;padding:12px;text-align:center;
+    border-radius:16px;
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.18);
+    transition:.3s;
+}
+.cards div:hover{
+    background:linear-gradient(135deg,rgba(255,209,102,.35),rgba(255,159,104,.25));
+    transform:translateY(-5px);
+}
+.cards b{display:block;color:#ffd166;font-size:clamp(18px,2vw,28px);}
+
+/* pill tags */
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;}
+.tags span{
+    padding:8px 22px;border-radius:99px;font-weight:bold;
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.2);
+    transition:.3s;
+}
+.tags span:hover{
+    background:linear-gradient(90deg,#ffd166,#ff9f68);
+    color:#4a1228;transform:translateY(-4px);
+}
+
+/* temple list */
+.t{
+    display:flex;gap:15px;align-items:center;
+    padding:12px 15px;margin-top:12px;
+    border-radius:14px;border-left:5px solid #ffd166;
+    background:rgba(255,255,255,0.1);
+    transition:.3s;
+}
+.t:hover{transform:translateX(6px);background:rgba(255,209,102,.25);}
+.t em{font-size:34px;font-style:normal;}
+.t p{margin:0;font-size:clamp(14px,1.3vw,17px);line-height:1.5;}
+.t b{color:#ffd166;font-size:1.1em;}
+
+/* contact form */
+form{display:flex;flex-direction:column;gap:15px;max-width:500px;margin:auto;}
+input,textarea{
+    width:100%;padding:12px 20px;font-size:16px;font-family:inherit;
+    color:white;outline:none;
+    border:1px solid rgba(255,255,255,0.25);border-radius:16px;
+    background:rgba(255,255,255,0.1);transition:.3s;
+}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,0.65);}
+input:focus,textarea:focus{border-color:#ffd166;background:rgba(255,255,255,0.18);}
+textarea{resize:none;}
+button{
+    padding:12px 40px;border:none;border-radius:99px;
+    background:linear-gradient(90deg,#ffd166,#ff9f68);
+    color:#4a1228;font-size:18px;font-weight:bold;cursor:pointer;transition:.3s;
+}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,0.3);}
+
+/* keyboard focus */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffd166;outline-offset:3px;}
+
+::-webkit-scrollbar{width:8px;}
+::-webkit-scrollbar-thumb{background:#ff9f68;border-radius:99px;}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}

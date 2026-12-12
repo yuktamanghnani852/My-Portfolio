@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            line-height: 1.5;
+            height: 100vh;
+            background-color: rgb(245, 214, 176);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            counter-reset: hello;
+        }
+        .box{
+            height: 87%;
+            width: 22%;
+            border-radius: 10px;
+            border: 1px solid black;
+            
+        }
+        .photo{
+            height: 30%;
+            width: 100%;
+            background-size: cover;
+           background-image: url(data:image/jpeg;base64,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);
+           border-top-left-radius: 10px;
+           border-top-right-radius: 10px;  
+        }
+        .min{
+            background-color: orange;
+            color: white;
+            border-radius: 20px;
+            padding: 5px 10px;
+            position: relative;
+            right: 0px;
+            left: 240px;
+            top: 10px;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .khanabanao input:checked + span{
+            text-decoration:line-through ;
+            color:gray ;
+            
+        }
+
+        .khanabanao{
+            list-style-type:none;
+        }
+        .content{
+            padding: 20px 0 0 20px;
+            background-color: white;
+            height: 70%;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+        li{
+            margin: 0 20px;
+        }
+        span{
+            padding-left:20px; ;
+        }
+        .khanabanao li{
+            border-bottom: 1px dashed lightgray;
+        }
+        .content p{
+            color: rgb(197, 173, 173);
+        }
+        .content h4{
+            color: orange;
+        }
+        .steps li::before{
+            counter-increment: hello;
+            content: counter(hello);
+            height: 20px;
+            width: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: orange;
+            padding: 10px;
+            border-radius: 50%;
+            color: white;
+        }
+        ol{
+            list-style-type: none;
+        }
+        .steps li{
+            display: flex;
+            gap: 10px;
+        }
+        .khanabanao li{
+            ascent-color:orange;
+        }
+        input[type=checkbox]{
+            accent-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="photo">
+            <span class="min"> 25 Min</span>
+        </div>
+        <div class="content">
+            <h3>Vegetable Pasta</h3>
+            <p>Serves 2·Easy</p>
+            <h4>Ingredients</h4>
+            <ul class="khanabanao">
+            <li><label for="c"><input type="checkbox" id="c"><span>200 g Pasta</span></input></label></li>
+            <li><label><input type="checkbox"><span>1 cup chopped Vegetable</span></input></label></li>
+            <li><label><input type="checkbox"><span>2 tbsp olive oil</span></input></label></li>
+            <li><label><input type="checkbox"><span>Salt and pepper</span></input></label></li>
+            </ul>
+            <h4>Steps</h4>
+            <ol class="steps">
+                <li>Boil pasta in salted water until tender.</li>
+                <li>Saute vegetables in olive oil for 5 minutes.</li>
+                <li>Toss everything together and season to taste.</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>

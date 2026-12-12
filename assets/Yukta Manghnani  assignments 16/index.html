@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: radial-gradient(white,lightgrey);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: system-ui;
+        }
+        .box{
+            height: 65%;
+            width: 35%;
+            border-radius:20px;
+            background:linear-gradient(135deg ,blue,aqua);
+            padding: 5px;
+        }
+        .inner{
+            height: 100%;
+            width: 100%;
+            background-color: #fff;
+            border-radius: 18px;
+            padding-top: 5%;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+            /* display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap; */
+        }
+        .circle{
+            height: 100px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            margin-left: 40%;
+            background:linear-gradient(135deg ,blue,aqua);
+            color: white;
+            font-size: 3rem;
+        }
+        h4{
+            font-weight: 400;
+            text-transform: uppercase;
+            color: blueviolet;
+            margin-left: 35%;
+        }
+        h1{
+            margin-left: 20%;
+        }
+        .button{
+            height: 25%;
+            /* width: 100%; */
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+            margin-top: 4%;
+        }
+        .button a{
+            width: 25%;
+            height: 90%;
+            /* border: 1px solid black; */
+            text-decoration: none;
+            text-align: center;
+            border-radius: 14px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            gap: 10%;
+            background:radial-gradient(whitesmoke,lightgrey);
+        }
+        .button a i{
+            color: blueviolet;
+            font-size: 1.5rem;
+        }
+        .button a p{
+            color:  black;
+        }
+        .button a:hover p, .button a:hover{
+            background: blueviolet;
+            color: white;
+        }
+        .button a:hover i{
+            color: white;
+        }
+        .button a:hover{
+            transform: translateY(-5px);
+            transition: .2s ease;
+        }
+        p{
+            text-align: center;
+            margin-top: 2%;
+        }
+         .inner::after{
+            content: "";
+            position:absolute;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            left: -100%;
+            background: linear-gradient(120deg,transparent,rgba(255,255,255,0.7),transparent);
+            transform: skew(-20deg);
+            transition: left 0.8s ease;
+            pointer-events: none;
+        }
+        .box:hover .inner::after{
+            left: 130%;
+        } 
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="inner">
+            <div class="circle">YM</div>
+            <h1>Yukta Manghnani</h1>
+            <h4>Web Developer</h4>
+            <div class="button">
+            <a href="tel:+918209596175"><i class="fas fa-phone fa-3px"></i><p>Call</p></a>
+            <a href="mailto:yuktamanghnani852@gmail.com"><i class="fas fa-envelope fa-3px"></i><p>Email</p></a>
+            <a href="wa.me/+918209596175"><i class="fab fa-whatsapp fa-3px"></i><p>Whatsapp</p></a>              
+            </div>
+            <p>Ajmer, Rajasthan, India <br>
+            www.YuktaManghnani.dev</p>
+        </div>
+    </div>
+</body>
+</html>
